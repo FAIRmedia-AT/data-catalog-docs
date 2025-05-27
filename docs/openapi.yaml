@@ -5,7 +5,10 @@ info:
   description: The FairMedia API is a data catalog that provides methods to describe and manage datasets
   version: 1.1.0
 servers:
-  - url: http://localhost:3000
+  - url: /
+    description: Backend
+  - url: /api/
+    description: Frontend
 paths:
   /login:
     post:
