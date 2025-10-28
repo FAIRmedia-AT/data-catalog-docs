@@ -6,6 +6,10 @@ The FAIRmedia Data Catalog is an application that allows datasets to be describe
 These dataset descriptions contain information about the dataset data, how the data was created and also legal information about the use of the dataset.
 The dataset descriptions can be managed and shared in this application.
 
+An overview of the Data Catalog and its features is available on [YouTube (3:28)](https://www.youtube.com/watch?v=8RwfTG4IOuM).
+
+[![Watch the video](./assets/video-thumbnail.jpg)](https://www.youtube.com/watch?v=8RwfTG4IOuM)
+
 ## Usage
 
 When the FAIRmedia Data Catalog is opened, you are first greeted with the start page. It currently displays all public datasets in a list.
@@ -26,7 +30,7 @@ When editing or creating a dataset, you will find the same tabs as in the detail
 The individual form fields are provided with a small help text that offers further information about what should be entered in the respective field.
 The aim is to describe existing datasets as precisely as possible in order to make it easier for others who may want to use the dataset to decide whether it meets their requirements.
 
-Public datasets are shared via Linked Data (JDON-LD) and are therefore accessible to everyone.
+Public datasets are shared via Linked Data (JSON-LD) and are therefore accessible to everyone.
 This allows you to integrate public datasets from other data catalogs into your own data catalog.
 Access the settings via the profile menu in the top right (you must be logged in) and add external sources.
 
