@@ -1,4 +1,4 @@
-# FairMedia Specification
+# FAIRmedia Specification
 
 Version 1.1.0
 
@@ -30,7 +30,7 @@ Version 1.1.0
   <tr>
     <td>fm</td>
     <td>https://joanneum.at/fairmedia/</td>
-    <td>FairMedia terms.</td>
+    <td>FAIRmedia terms.</td>
   </tr>
 </table>
 

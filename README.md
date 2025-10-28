@@ -1,14 +1,14 @@
 <img src="assets/fairmedia-logo.png" width="30%">
 
-# FairMedia Data Catalog Documentation
+# FAIRmedia Data Catalog Documentation
 
-The FairMedia Data Catalog is an application that allows datasets to be described in order to make them accessible to others.
+The FAIRmedia Data Catalog is an application that allows datasets to be described in order to make them accessible to others.
 These dataset descriptions contain information about the dataset data, how the data was created and also legal information about the use of the dataset.
 The dataset descriptions can be managed and shared in this application.
 
 ## Usage
 
-When the FairMedia Data Catalog is opened, you are first greeted with the start page. It currently displays all public datasets in a list.
+When the FAIRmedia Data Catalog is opened, you are first greeted with the start page. It currently displays all public datasets in a list.
 You can open these and view more detailed information about them. The detail page is divided into several tabs (General, Terms & Liabilities, Responsible AI, Distributions and Record Sets) to display the information more clearly.
 
 To access further information, you have to log in. You will then see a list of all datasets created and another button next to the login button to create datasets.
@@ -39,19 +39,19 @@ You only have read access to the datasets integrated via Linked Data, while you 
 
 ## Architecture
 
-<img src="docs/fairmedia-c4-diagram.drawio.svg" alt="C4 Diagram FairMedia Data Catalog" width="100%">
+<img src="docs/fairmedia-c4-diagram.drawio.svg" alt="C4 Diagram FAIRmedia Data Catalog" width="100%">
 
-The FairMedia Data Catalog provides two interfaces to the outside world.
+The FAIRmedia Data Catalog provides two interfaces to the outside world.
 On the one hand, there is an API interface that provides various endpoints for managing datasets (for more detailed information, see the [OpenAPI Schema](docs/openapi.yaml)).
-For example, partners can extend their own software and access the FairMedia Data Catalog directly from there.
+For example, partners can extend their own software and access the FAIRmedia Data Catalog directly from there.
 On the other hand, a frontend is also provided, which can be used to manage datasets easily with a user interface.
-This also outputs JSON-LD, which releases linked data and can be found by crawlers. This linked data is structured according to the [FairMedia Specification](docs/fairmedia-spec.md).
+This also outputs JSON-LD, which releases linked data and can be found by crawlers. This linked data is structured according to the [FAIRmedia Specification](docs/fairmedia-spec.md).
 
 Internally, everything is managed by a backend, which takes care of the API requests and has access to the database.
 
 ## Schema
 
-The FairMedia schema is based on the dataset vocabulary of [schema.org](https://schema.org), the [Croissant specification](https://docs.mlcommons.org/croissant/docs/croissant-spec.html) including the [Croissant RAI](https://docs.mlcommons.org/croissant/docs/croissant-rai-spec.html) (Responsible AI) specification and extends it with a few additional properties.
+The FAIRmedia schema is based on the dataset vocabulary of [schema.org](https://schema.org), the [Croissant specification](https://docs.mlcommons.org/croissant/docs/croissant-spec.html) including the [Croissant RAI](https://docs.mlcommons.org/croissant/docs/croissant-rai-spec.html) (Responsible AI) specification and extends it with a few additional properties.
 In particular, legal information has been added.
 
 ### Croissant 🥐 by MLCommons
@@ -69,7 +69,7 @@ Additionally, it facilitates the development of tools that assist in the creatio
 Croissant leverages schema.org and its `Dataset` vocabulary to improve dataset discoverability.
 It is already integrated into popular platforms such as Google Dataset Search, Kaggle, OpenML, Hugging Face and TensorFlow Datasets.
 
-In our FairMedia Data Catalog, we utilize Croissant to provide datasets that come with comprehensive descriptions and are presented in a consistent and standardized format.
+In our FAIRmedia Data Catalog, we utilize Croissant to provide datasets that come with comprehensive descriptions and are presented in a consistent and standardized format.
 
 You can find more information about Croissant on the [official website](https://mlcommons.org/croissant) and on the [GitHub repository](https://github.com/mlcommons/croissant).
 
@@ -83,9 +83,9 @@ Currently, Croissant covers only minimal legal information regarding datasets an
 - **Data Anonymization**: Methods used for data anonymization, measures taken to protect the data and identification of personal data included in the dataset
 - **Access Conditions**: Clarification on the conditions under which the dataset can be accessed
 
-### FairMedia Specification
+### FAIRmedia Specification
 
-To address these gaps, we have extended the Croissant specification, resulting in the [FairMedia Specification](docs/fairmedia-spec.md). The following additions were made:
+To address these gaps, we have extended the Croissant specification, resulting in the [FAIRmedia Specification](docs/fairmedia-spec.md). The following additions were made:
 
 <table>
   <tr>
@@ -142,11 +142,11 @@ To address these gaps, we have extended the Croissant specification, resulting i
   </tr>
 </table>
 
-These changes are documented as RDF in the [FairMedia Ontology](docs/fairmedia-ontology.ttl).
+These changes are documented as RDF in the [FAIRmedia Ontology](docs/fairmedia-ontology.ttl).
 
 ## Next Steps
 
-We plan to propose and contribute the FairMedia Specification and its extensions to the Croissant Specification.
+We plan to propose and contribute the FAIRmedia Specification and its extensions to the Croissant Specification.
 
 We also want to improve access management, taking into account that some datasets can be downloaded directly from a URL, some datasets must be requested via a form, and other datasets require a contract to access.
 
